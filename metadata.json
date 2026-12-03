@@ -1,0 +1,6 @@
+{
+  "name": "Fold.io",
+  "description": "Sleek concurrent multiplayer territory capture arena. Choose your name, create or join a room with friends, and claim the board.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
